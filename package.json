@@ -1,0 +1,43 @@
+{
+  "name": "ai-pair-engineer",
+  "version": "0.1.0",
+  "description": "An AI-powered pair programming assistant that reviews code, detects architectural flaws, suggests tests, and proposes refactoring improvements.",
+  "main": "dist/cli.js",
+  "bin": {
+    "ai-pair": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli.js",
+    "dev": "ts-node src/cli.ts",
+    "test": "jest --coverage",
+    "lint": "tsc --noEmit"
+  },
+  "keywords": [
+    "ai",
+    "code-review",
+    "pair-programming",
+    "gemini",
+    "cli"
+  ],
+  "author": "Ahmad Ali",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "chalk": "^5.6.2",
+    "commander": "^14.0.3",
+    "dotenv": "^17.3.1",
+    "marked": "^15.0.12",
+    "marked-terminal": "^7.3.0",
+    "ora": "^9.3.0"
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "@types/node": "^25.3.3",
+    "jest": "^30.2.0",
+    "ts-jest": "^29.4.6",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
